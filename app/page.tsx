@@ -199,7 +199,7 @@ export default function HomePage() {
             title="Explore our other apps & sites"
           />
           <div
-            className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-4"
+            className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-5"
           >
             {network.map((n) => (
               <a

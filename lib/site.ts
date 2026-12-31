@@ -54,6 +54,12 @@ export const network = [
     image: "/shots/gita-app.webp",
   },
   {
+    label: "Ramayana",
+    note: "The Ramayana, verse by verse",
+    href: "https://ramayana.com",
+    image: "/shots/ramayana.webp",
+  },
+  {
     label: "Hanuman Chalisa",
     note: "Chant along, with meaning",
     href: "https://hanumanchalisa.net",

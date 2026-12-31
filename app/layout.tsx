@@ -76,6 +76,7 @@ function OrgJsonLd() {
           "https://bhagavadgita.com",
           "https://hanumanchalisa.net",
           "https://radhakrishna.com",
+          "https://ramayana.com",
           "https://www.linkedin.com/company/vedvyas/",
           "https://github.com/gita",
           ...social.map((s) => s.href),

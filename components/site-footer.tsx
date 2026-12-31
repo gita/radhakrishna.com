@@ -57,7 +57,7 @@ export function SiteFooter() {
       <div className="border-t border-border/70">
         <div className="container flex flex-col items-center justify-between gap-2 py-5 text-xs text-muted-foreground sm:flex-row">
           <p>
-            &copy; 2026{" "}
+            &copy; {new Date().getFullYear()}{" "}
             <a
               href={site.foundation.href}
               target="_blank"
