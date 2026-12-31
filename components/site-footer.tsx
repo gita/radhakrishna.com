@@ -2,6 +2,10 @@ import Link from "next/link";
 import Image from "next/image";
 import { nav, network, social, site } from "@/lib/site";
 
+/** The foundation is in India, but build servers run on UTC. */
+const currentYear = () =>
+  new Intl.DateTimeFormat("en", { year: "numeric", timeZone: "Asia/Kolkata" }).format(new Date());
+
 /** Server-rendered footer. Carries the org entity graph (docs/03 §8). */
 export function SiteFooter() {
   return (
@@ -57,7 +61,7 @@ export function SiteFooter() {
       <div className="border-t border-border/70">
         <div className="container flex flex-col items-center justify-between gap-2 py-5 text-xs text-muted-foreground sm:flex-row">
           <p>
-            &copy; {new Date().getFullYear()}{" "}
+            &copy; {currentYear()}{" "}
             <a
               href={site.foundation.href}
               target="_blank"
